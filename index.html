@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title data-config="title">Joyeux Anniversaire</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <!-- ÉCRAN MOT DE PASSE -->
+    <div id="password-screen">
+      <div class="password-box">
+        <div class="eyebrow">Accès privé</div>
+        <h2 class="password-title">Entrez la clé</h2>
+        <p class="password-subtitle">Cet présent est réservé</p>
+
+        <form id="passwordForm">
+          <input
+            type="password"
+            id="passwordInput"
+            placeholder="Entrez-votre mot de passe..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="btn-password">Ouvrir</button>
+        </form>
+
+        <p id="passwordError" class="password-error">Mot de passe incorrect</p>
+      </div>
+    </div>
+
+    <!-- ENVELOPPE -->
+    <div id="envelope-screen">
+      <div class="stars" id="stars"></div>
+      <div class="envelope-wrap" id="envWrap">
+        <div class="envelope">
+          <div class="envelope-flap"></div>
+          <div class="card">
+            <div class="eyebrow">Une surprise pour toi</div>
+            <div class="card-names" data-config="prenom">Dorcas</div>
+            <div class="card-sub">Joyeux Anniversaire ✨</div>
+          </div>
+        </div>
+        <div class="seal" data-config="initiales">D</div>
+      </div>
+      <button class="btn-open" id="openBtn">Laissez-vous surprendre…</button>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero" id="hero">
+      <img
+        src="photos/photo1.jpg"
+        alt="Photo anniversaire"
+        onerror="
+          this.src =
+            'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900'
+        "
+      />
+      <div class="hero-content">
+        <div class="eyebrow light">C'est ton jour</div>
+        <h1 class="names" data-config="prenom">Dorcas</h1>
+
+        <p class="hero-date">
+          <span data-config="dateAffichage">Lundi 07 décembre 2026</span> ·
+          <span data-config="lieuAdresse">Bonne fête chére DODO</span>
+        </p>
+
+        <p class="hero-subtitle" data-config="messageAccueil">
+          Une journée rien que pour toi.
+        </p>
+
+        <div class="typewriter-box">
+          <span id="typewriter"></span><span class="cursor">|</span>
+        </div>
+      </div>
+      <div class="scroll-hint">↓ Défiler pour découvrir</div>
+    </header>
+
+    <main>
+      <!-- DESCRIPTION -->
+      <section class="section bg-rose-light">
+        <div class="container center">
+          <div class="eyebrow reveal">Pour toi</div>
+          <h2 class="words reveal">Tu es tout simplement magnifique.</h2>
+          <div class="big-emoji reveal">🎂🎉🎁</div>
+          <p class="description reveal" data-config="description">
+            Tu es une personne magnifique, sympathique et attentionnée. Que ta
+            vie soit remplie de joie, de réussite, de bonne santé et de
+            prospérité. Joyeux anniversaire !
+          </p>
+          <div class="hearts reveal">✦ &nbsp; ♡ &nbsp; ✦</div>
+        </div>
+      </section>
+
+      <!-- GALERIE -->
+      <section class="section">
+        <div class="container">
+          <div class="eyebrow reveal">Galerie</div>
+          <h2 class="words reveal">Que des beaux souvenirs.</h2>
+          <div class="gallery" id="galerie"></div>
+        </div>
+      </section>
+
+      <!-- TENUE -->
+      <section class="section bg-rose-light">
+        <div class="container center">
+          <div class="eyebrow reveal">Tenue</div>
+          <h2 class="words reveal">Viens briller.</h2>
+          <p class="reveal" data-config="dressCode">
+            Tenue chic et festive. Viens briller comme la star du jour.
+          </p>
+          <div class="dots reveal" id="dots"></div>
+          <p
+            class="reveal"
+            style="font-size: 0.85rem; margin-top: 12px; opacity: 0.7"
+          >
+            Rose · Doré · Blanc
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-small">MERCI DE FAIRE PARTIE DE TON ANNIVERSAIRE</div>
+      <div class="footer-names" data-config="prenom">Dorcas</div>
+      <div class="footer-hashtag" data-config="hashtag">
+        #JoyeuxAnniversaireDorcas
+      </div>
+      <div class="footer-emoji">💖 ✨ 🎂</div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
